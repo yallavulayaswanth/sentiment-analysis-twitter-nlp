@@ -1,0 +1,25 @@
+text_id,text,label,predicted_label
+T033,Search results are helpful.,positive,negative
+T034,Search results are helpful for my team.,positive,negative
+T035,Search results are helpful during the trial.,positive,negative
+T036,Search results are helpful this week.,positive,negative
+T037,My export worked perfectly.,positive,negative
+T038,My export worked perfectly for my team.,positive,negative
+T039,My export worked perfectly during the trial.,positive,negative
+T040,My export worked perfectly this week.,positive,negative
+T073,Search results are irrelevant.,negative,negative
+T074,Search results are irrelevant for my team.,negative,negative
+T075,Search results are irrelevant during the trial.,negative,negative
+T076,Search results are irrelevant this week.,negative,negative
+T077,My export lost records.,negative,negative
+T078,My export lost records for my team.,negative,negative
+T079,My export lost records during the trial.,negative,negative
+T080,My export lost records this week.,negative,negative
+T113,Search has a date filter.,neutral,neutral
+T114,Search has a date filter for my team.,neutral,neutral
+T115,Search has a date filter during the trial.,neutral,neutral
+T116,Search has a date filter this week.,neutral,neutral
+T117,My export contains ten columns.,neutral,negative
+T118,My export contains ten columns for my team.,neutral,negative
+T119,My export contains ten columns during the trial.,neutral,negative
+T120,My export contains ten columns this week.,neutral,negative
